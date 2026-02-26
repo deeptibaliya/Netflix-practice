@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix - Premium Browse Experience</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-left">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix" class="logo">
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">TV Shows</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">New & Popular</a></li>
+        <li><a href="#">My List</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <i class="fas fa-search"></i>
+      <i class="fas fa-bell"></i>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" alt="Profile"
+        class="profile-img">
+    </div>
+  </nav>
+
+  <header class="billboard"
+    style="background-image: url('https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=2070&auto=format&fit=crop');">
+    <div class="billboard-overlay"></div>
+    <div class="billboard-content">
+      <h1 class="billboard-title">THE COSMOS</h1>
+      <p class="billboard-desc">
+        Beyond the stars lies a mystery that will change humanity forever. Join a team of elite explorers on a journey
+        to the edge of the galaxy in this Netflix Original Series.
+      </p>
+      <div class="billboard-actions">
+        <button class="btn btn-play"><i class="fas fa-play"></i> Play</button>
+        <button class="btn btn-info"><i class="fas fa-info-circle"></i> More Info</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="main-container">
+    <!-- Row 1: Trending Now -->
+    <section class="row">
+      <h2 class="row-title">Trending Now</h2>
+      <div class="row-cards">
+        <!-- Card 1 -->
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?q=80&w=800&auto=format&fit=crop"
+            class="card-img" alt="Inception">
+          <div class="card-info">
+            <div class="info-header">
+              <span class="action-icon play-solid"><i class="fas fa-play"></i></span>
+              <span class="action-icon"><i class="fas fa-plus"></i></span>
+              <span class="action-icon"><i class="fas fa-thumbs-up"></i></span>
+            </div>
+            <div class="info-meta">
+              <span class="match-score">98% Match</span>
+              <span class="age-rating">13+</span>
+              <span>2h 28m</span>
+            </div>
+            <div class="info-genres">
+              <span>Mind-bending</span>
+              <span class="genre-dot">•</span>
+              <span>Sci-Fi</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800&auto=format&fit=crop"
+            class="card-img" alt="Interstellar">
+          <div class="card-info">
+            <div class="info-header">
+              <span class="action-icon play-solid"><i class="fas fa-play"></i></span>
+              <span class="action-icon"><i class="fas fa-plus"></i></span>
+            </div>
+            <div class="info-meta">
+              <span class="match-score">96% Match</span>
+              <span class="age-rating">PG-13</span>
+              <span>2h 49m</span>
+            </div>
+            <div class="info-genres">
+              <span>Adventure</span>
+              <span class="genre-dot">•</span>
+              <span>Emotional</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?q=80&w=800&auto=format&fit=crop"
+            class="card-img" alt="Dark Knight">
+          <div class="card-info">
+            <div class="info-header">
+              <span class="action-icon play-solid"><i class="fas fa-play"></i></span>
+              <span class="action-icon"><i class="fas fa-plus"></i></span>
+            </div>
+            <div class="info-meta">
+              <span class="match-score">99% Match</span>
+              <span class="age-rating">16+</span>
+            </div>
+            <div class="info-genres">
+              <span>Dark</span>
+              <span class="genre-dot">•</span>
+              <span>Gritty</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=800&auto=format&fit=crop"
+            class="card-img" alt="Matrix">
+          <div class="card-info">
+            <div class="info-header">
+              <span class="action-icon play-solid"><i class="fas fa-play"></i></span>
+              <span class="action-icon"><i class="fas fa-plus"></i></span>
+            </div>
+            <div class="info-meta">
+              <span class="match-score">94% Match</span>
+              <span class="age-rating">18+</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1542204112-163df671e6bc?q=80&w=800&auto=format&fit=crop"
+            class="card-img" alt="Pulp Fiction">
+          <div class="card-info">
+            <div class="info-header">
+              <span class="action-icon play-solid"><i class="fas fa-play"></i></span>
+              <span class="action-icon"><i class="fas fa-plus"></i></span>
+            </div>
+            <div class="info-meta">
+              <span class="match-score">92% Match</span>
+              <span class="age-rating">18+</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 2: Critically Acclaimed -->
+    <section class="row">
+      <h2 class="row-title">Critically Acclaimed</h2>
+      <div class="row-cards">
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?q=80&w=800&auto=format&fit=crop"
+            class="card-img">
+          <div class="card-info">
+            <div class="info-header">
+              <span class="action-icon play-solid"><i class="fas fa-play"></i></span>
+            </div>
+            <div class="info-meta">
+              <span class="match-score">99% Match</span>
+              <span class="age-rating">18+</span>
+            </div>
+            <div class="info-genres"><span>Cinematic</span></div>
+          </div>
+        </div>
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1485095329183-d0797cdc5676?q=80&w=800&auto=format&fit=crop"
+            class="card-img">
+          <div class="card-info">
+            <div class="info-header">
+              <span class="action-icon play-solid"><i class="fas fa-play"></i></span>
+            </div>
+            <div class="info-meta"><span class="match-score">97% Match</span></div>
+          </div>
+        </div>
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1512113569142-8a60fccc7caa?q=80&w=800&auto=format&fit=crop"
+            class="card-img">
+          <div class="card-info">
+            <div class="info-meta"><span class="match-score">95% Match</span></div>
+          </div>
+        </div>
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1533488765986-dfa2a9939acd?q=80&w=800&auto=format&fit=crop"
+            class="card-img">
+          <div class="card-info">
+            <div class="info-meta"><span class="match-score">93% Match</span></div>
+          </div>
+        </div>
+        <div class="card-wrapper">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop"
+            class="card-img">
+          <div class="card-info">
+            <div class="info-meta"><span class="match-score">90% Match</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <div class="social-links">
+      <i class="fab fa-facebook-square"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-twitter"></i>
+      <i class="fab fa-youtube"></i>
+    </div>
+    <div class="footer-grid">
+      <a href="#">Audio Description</a>
+      <a href="#">Help Centre</a>
+      <a href="#">Gift Cards</a>
+      <a href="#">Media Centre</a>
+      <a href="#">Investor Relations</a>
+      <a href="#">Jobs</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Privacy</a>
+      <a href="#">Legal Notices</a>
+      <a href="#">Cookie Preferences</a>
+      <a href="#">Corporate Information</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <button class="service-btn">Service Code</button>
+    <p class="copyright">&copy; 1997-2026 Netflix, Inc.</p>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
+</body>
+
+</html>
